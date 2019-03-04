@@ -2,7 +2,11 @@ Welcome to the rules-and-dice wiki!
 
 
 ## Conception de l'application
-Création de Milestones.
+Création de Milestones : 
+- Développement
+- Présentation
+- Conception
+- Publication
 Application sur le site et porté sur le téléphone à l'aide d'un PWA
 
 ## Choix technologique  
