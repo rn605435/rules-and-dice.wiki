@@ -2,7 +2,7 @@
 * [Home](https://github.com/rn605435/rules-and-dice/wiki)
 
 **Plan**
-* [Développement]
+* [Développement](https://github.com/rn605435/rules-and-dice/wiki/D%C3%A9veloppement)
 * [Présentation]
 * [Conception]
 * [Publication App]
